@@ -97,7 +97,7 @@
     const lo = toRgb(token('--point-lo'));
     const mid = toRgb(token('--point-mid'));
     const hi = toRgb(token('--point-hi'));
-    const lime = toRgb(token('--color-accent'));
+    const found = toRgb(token('--color-accent'));
     const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
     const ramp = (t) => (t < 0.5 ? mix(lo, mid, t * 2) : mix(mid, hi, (t - 0.5) * 2));
 
@@ -147,7 +147,7 @@
         const fade = Math.max(0, Math.min(1, (k - 0.72) * 2.6));
         const lift = Math.max(0, 1 - Math.abs(rx - sweep) / 0.09);
         let col;
-        if (p.found) col = lime;
+        if (p.found) col = found;
         else col = mix(ramp(p.t), hi, lift * 0.85);
         const a = (p.found ? 0.95 : 0.35 + p.t * 0.5 + lift * 0.4) * fade;
         if (a <= 0.02) continue;
