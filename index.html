@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yusairi Yap, senior software engineer</title>
+  <meta name="description" content="Yusairi Yap builds payment, telco and bill-payment integrations in .NET on AWS at Fiuu in Kuala Lumpur, plus Android, Flutter and smartwatch apps on the side.">
+  <meta name="theme-color" content="#0b1116">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yusairi Yap, senior software engineer">
+  <meta property="og:description" content="Payments, telco and bill-payment integrations in .NET on AWS. Side projects in Android, Flutter and Zepp OS.">
+  <meta property="og:url" content="https://yusairiyap.github.io/about-me/">
+  <meta property="og:image" content="https://yusairiyap.github.io/about-me/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@200..500,0,0..100&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__row">
+      <a class="nav__mark" href="#top" aria-label="Yusairi Yap, back to top">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <span>Yusairi Yap</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#path">Path</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="mailto:yusairiyap@gmail.com">Email me</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <figure class="hero__cloud" data-loop aria-label="A slowly turning point cloud of hills, with one lit cluster marking the Klang Valley">
+        <canvas id="cloud" aria-hidden="true"></canvas>
+        <div class="callout" id="callout" aria-hidden="true">
+          <span class="callout__dot"></span>
+          <span class="callout__text">Klang Valley<br><span class="num">3.07<span class="u">&thinsp;°N</span> 101.52<span class="u">&thinsp;°E</span></span></span>
+        </div>
+        <button class="btn btn--line btn--small hero__pause" type="button" data-loop-toggle>Pause</button>
+      </figure>
+      <div class="container hero__body">
+        <h1 id="hero-title">I build the code payments run on.</h1>
+        <p class="lead">Senior software engineer at Fiuu in Kuala Lumpur, shipping since 2021.</p>
+        <div class="hero__actions">
+          <a class="btn" href="mailto:yusairiyap@gmail.com">Email me</a>
+          <a class="btn btn--line" href="#work">See the work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="work-title">What I do at Fiuu</h2>
+          <p class="lead">A prepaid reload and payment platform that connects merchants to telco, gaming, gift card and bill-payment partners.</p>
+        </div>
+        <ol class="rows">
+          <li class="row" data-reveal>
+            <h3>Partner integrations</h3>
+            <p>Telco, bill-payment and pinless top-ups, plus direct game-credit APIs that replaced pre-bought PIN stock.</p>
+            <p class="tags">Written in C# and VB.NET</p>
+          </li>
+          <li class="row" data-reveal>
+            <h3>New services, end to end</h3>
+            <p>Designed a game recharge service from scratch: code structure, API design and database.</p>
+            <p class="tags">On .NET 10 with SQL Server</p>
+          </li>
+          <li class="row" data-reveal>
+            <h3>Production on AWS</h3>
+            <p>Back office, partner APIs, terminal server and scheduled jobs, watched in New Relic and CloudWatch.</p>
+            <p class="tags">Running on Amazon EC2 and RDS</p>
+          </li>
+          <li class="row" data-reveal>
+            <h3>AI agents and testing</h3>
+            <p>A team agent platform, a release tool with go or no-go checks, and an AI-assisted test framework.</p>
+            <p class="tags">Built with Claude Code and Playwright</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section case" aria-labelledby="case-title">
+      <div class="container case__grid">
+        <div class="case__text">
+          <h2 id="case-title">E-invoicing, from design to support</h2>
+          <p class="lead">When Malaysia moved to LHDN e-invoicing, I led Fiuu’s integration as main engineer.</p>
+          <p>I designed it, built it and still support it.</p>
+        </div>
+        <figure class="ticks award">
+          <p class="award__label">Fiuu Innovation Champion Award</p>
+          <p class="award__figure num">2025</p>
+          <p class="award__note">For proposing and co-building the release tool the team now uses on every release.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="head head--split">
+          <div>
+            <h2 id="projects-title">Built after hours</h2>
+            <p class="lead">Apps I make for my car, my phone and my watch.</p>
+          </div>
+          <fieldset class="layers" aria-controls="project-list">
+            <legend>Show</legend>
+            <label class="switch"><input type="checkbox" value="android" checked><span>Android</span></label>
+            <label class="switch"><input type="checkbox" value="flutter" checked><span>Flutter</span></label>
+            <label class="switch"><input type="checkbox" value="web" checked><span>Web</span></label>
+            <label class="switch"><input type="checkbox" value="watch" checked><span>Smartwatch</span></label>
+          </fieldset>
+        </div>
+        <ul class="index" id="project-list">
+          <li class="index__row" data-kind="android">
+            <a class="index__link" href="https://github.com/yusairiyap/zrAuto">
+              <span class="index__name">zrAuto</span>
+              <span class="index__what">A media player for Android Auto with YouTube, offline downloads and lyrics, built on the open-source Fermata player.</span>
+              <span class="index__stack">Android, Java</span>
+            </a>
+          </li>
+          <li class="index__row" data-kind="flutter web">
+            <a class="index__link" href="https://yusairiyap.github.io/zrNotes/">
+              <span class="index__name">zrNotes</span>
+              <span class="index__what">Notes on a free canvas with folders, subnotes, a mind map and six looks. Open the web version.</span>
+              <span class="index__stack">Flutter, Supabase</span>
+            </a>
+          </li>
+          <li class="index__row" data-kind="flutter">
+            <a class="index__link" href="https://github.com/yusairiyap/pc-ify">
+              <span class="index__name">pc-ify</span>
+              <span class="index__what">Stream and download files from a home PC or phone to any device on the same Wi-Fi, no internet needed.</span>
+              <span class="index__stack">Flutter, Dart, WinForms</span>
+            </a>
+          </li>
+          <li class="index__row" data-kind="flutter">
+            <a class="index__link" href="https://github.com/yusairiyap/zrGallery">
+              <span class="index__name">zrGallery</span>
+              <span class="index__what">A photo and video gallery with live collages and a tablet layout.</span>
+              <span class="index__stack">Flutter</span>
+            </a>
+          </li>
+          <li class="index__row" data-kind="web">
+            <a class="index__link" href="https://github.com/yusairiyap/makanApe">
+              <span class="index__name">makanApe</span>
+              <span class="index__what">Can’t decide where to eat? It finds places near you and spins a wheel.</span>
+              <span class="index__stack">Next.js, OpenStreetMap</span>
+            </a>
+          </li>
+          <li class="index__row" data-kind="watch">
+            <div class="index__link">
+              <span class="index__name">Islamic Prayer Times</span>
+              <span class="index__what">Prayer times on Zepp OS watches, with <strong class="num">70,000+</strong> downloads worldwide.</span>
+              <span class="index__stack">Zepp OS, JavaScript</span>
+            </div>
+          </li>
+          <li class="index__row" data-kind="watch">
+            <div class="index__link">
+              <span class="index__name">Islamic Qibla</span>
+              <span class="index__what">A Qibla compass for Zepp OS watches, downloaded in <strong class="num">120+</strong> countries.</span>
+              <span class="index__stack">Zepp OS, JavaScript</span>
+            </div>
+          </li>
+        </ul>
+        <p class="index__empty" id="project-empty" hidden>Nothing left to show. Switch a kind back on above.</p>
+      </div>
+    </section>
+
+    <section class="section" id="path" aria-labelledby="path-title">
+      <div class="container">
+        <h2 id="path-title" class="visually-hidden">Path so far</h2>
+        <ol class="path">
+          <li class="stage">
+            <h3 class="stage__head">1.0 Study</h3>
+            <div class="stage__body stage__body--figure">
+              <p class="figure num">3.96<span class="u">&thinsp;/ 4.00</span></p>
+              <p>Bachelor of Software Engineering (Hons.), Universiti Selangor, 2021. Chancellor’s Award, best student of the faculty and of the programme.</p>
+            </div>
+          </li>
+          <li class="stage">
+            <h3 class="stage__head">2.0 Publish</h3>
+            <div class="stage__body">
+              <p class="stage__quote">ELDIARY: a digital diary mobile application integrated with emotion recognition for the elderly.</p>
+              <p class="muted">IEEE publication, November 2021. Native Android with Firebase.</p>
+            </div>
+          </li>
+          <li class="stage">
+            <h3 class="stage__head">3.0 Ship</h3>
+            <div class="stage__body">
+              <table class="log">
+                <caption class="visually-hidden">Roles so far</caption>
+                <thead><tr><th scope="col">Role</th><th scope="col">Where</th><th scope="col">When</th></tr></thead>
+                <tbody>
+                  <tr><td>Software engineering intern</td><td>Razer Malaysia</td><td class="num">2020 to 2021</td></tr>
+                  <tr><td>Software engineer</td><td>Fiuu</td><td class="num">2021 to 2025</td></tr>
+                  <tr class="is-live"><td><span class="live" aria-hidden="true"></span>Senior software engineer</td><td>Fiuu</td><td class="num">2025 to now</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="container">
+      <p class="foot__statement">Working on payments, integrations or AI tooling? I’d like to hear about it.</p>
+      <div class="foot__actions">
+        <a class="btn" href="mailto:yusairiyap@gmail.com">yusairiyap@gmail.com</a>
+        <button class="btn btn--line" type="button" id="copy-email" data-email="yusairiyap@gmail.com">Copy email</button>
+        <span class="foot__status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <ul class="foot__links">
+        <li><a href="https://www.linkedin.com/in/yusairi-yap">LinkedIn</a></li>
+        <li><a href="https://github.com/yusairiyap">GitHub</a></li>
+        <li>Kuala Lumpur, Malaysia</li>
+        <li>English and Bahasa Malaysia</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="scripts/site.js" defer></script>
+</body>
+</html>
