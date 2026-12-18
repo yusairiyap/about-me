@@ -83,18 +83,7 @@
             <div class="row__head"><h3>New services, end to end</h3><p class="tags">A new product line for merchants</p></div>
             <p>Built a game recharge service from scratch: code, API and database. Try the player’s flow.</p>
             <figure class="topup ticks" data-topup data-live aria-label="Interactive game top-up demo: pick a game, enter a player ID, pay, then see the credits arrive in the game">
-              <ol class="topup__steps"><li><button type="button" data-step="0" aria-pressed="true"><span class="num">1</span> Pick game</button></li>
-          <li class="row" data-reveal>
-            <div class="row__head"><h3>One platform, two countries</h3><p class="tags">Data migration and cross-country logins</p></div>
-            <p>Merged the Malaysia and global systems into one codebase, then moved the Philippines onto it.</p>
-            <figure class="diagram ticks diagram--country" data-live data-country aria-label="Diagram: Malaysia and the Philippines share one portal, API and database">
-              <div class="country" role="group" aria-label="Show a country">
-                <button type="button" data-cc-btn="MY" aria-pressed="true">Malaysia</button>
-                <button type="button" data-cc-btn="PH" aria-pressed="false">Philippines</button>
-              </div>
-              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><rect class="d-zone" x="112" y="4" width="184" height="160" rx="4"/><text class="d-cap" x="122" y="20">One codebase</text><g class="d-node d-country" data-country-node="MY"><rect x="6" y="36" width="84" height="28" rx="3"/><text x="48.0" y="54.0" text-anchor="middle">Malaysia</text></g><g class="d-node d-country" data-country-node="PH"><rect x="6" y="104" width="84" height="28" rx="3"/><text x="48.0" y="122.0" text-anchor="middle">Philippines</text></g><path class="d-line" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-line" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--my" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--ph" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><g class="d-node d-layer" style="--i:0"><rect x="132" y="34" width="150" height="32" rx="3"/><text x="207" y="54" text-anchor="middle" data-cur>Portal, prices in RM</text></g><g class="d-node d-layer" style="--i:1"><rect x="132" y="78" width="150" height="32" rx="3"/><text x="207" y="98" text-anchor="middle" data-cc>API, country MY</text></g><g class="d-node d-layer" style="--i:2"><path d="M132 126 v22 a75 8 0 0 0 150 0 v-22"/><ellipse cx="207" cy="126" rx="75" ry="8"/><text x="207" y="148" text-anchor="middle">Shared database</text></g><path class="d-flow d-flow--down" d="M207 66 V78" pathLength="100"/><path class="d-flow d-flow--down2" d="M207 110 V118" pathLength="100"/></svg>
-            </figure>
-          </li><li><button type="button" data-step="1" aria-pressed="false"><span class="num">2</span> Player ID</button></li><li><button type="button" data-step="2" aria-pressed="false"><span class="num">3</span> Pay</button></li><li><button type="button" data-step="3" aria-pressed="false"><span class="num">4</span> In game</button></li></ol>
+              <ol class="topup__steps"><li><button type="button" data-step="0" aria-pressed="true"><span class="num">1</span> Pick game</button></li><li><button type="button" data-step="1" aria-pressed="false"><span class="num">2</span> Player ID</button></li><li><button type="button" data-step="2" aria-pressed="false"><span class="num">3</span> Pay</button></li><li><button type="button" data-step="3" aria-pressed="false"><span class="num">4</span> In game</button></li></ol>
               <div class="topup__stage">
                 <div class="topup__panel is-on" data-panel="0">
                   <p class="topup__title">Choose a game</p>
@@ -121,6 +110,17 @@
                   </div>
                 </div>
               </div>
+            </figure>
+          </li>
+          <li class="row" data-reveal>
+            <div class="row__head"><h3>One platform, two countries</h3><p class="tags">Data migration and cross-country logins</p></div>
+            <p>Merged the Malaysia and global systems into one codebase, then moved the Philippines onto it.</p>
+            <figure class="diagram ticks diagram--country" data-live data-country aria-label="Diagram: Malaysia and the Philippines share one portal, API and database">
+              <div class="country" role="group" aria-label="Show a country">
+                <button type="button" data-cc-btn="MY" aria-pressed="true">Malaysia</button>
+                <button type="button" data-cc-btn="PH" aria-pressed="false">Philippines</button>
+              </div>
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><rect class="d-zone" x="112" y="4" width="184" height="160" rx="4"/><text class="d-cap" x="122" y="20">One codebase</text><g class="d-node d-country" data-country-node="MY"><rect x="6" y="36" width="84" height="28" rx="3"/><text x="48.0" y="54.0" text-anchor="middle">Malaysia</text></g><g class="d-node d-country" data-country-node="PH"><rect x="6" y="104" width="84" height="28" rx="3"/><text x="48.0" y="122.0" text-anchor="middle">Philippines</text></g><path class="d-line" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-line" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--my" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--ph" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><g class="d-node d-layer" style="--i:0"><rect x="132" y="34" width="150" height="32" rx="3"/><text x="207" y="54" text-anchor="middle" data-cur>Portal, prices in RM</text></g><g class="d-node d-layer" style="--i:1"><rect x="132" y="78" width="150" height="32" rx="3"/><text x="207" y="98" text-anchor="middle" data-cc>API, country MY</text></g><g class="d-node d-layer" style="--i:2"><path d="M132 126 v22 a75 8 0 0 0 150 0 v-22"/><ellipse cx="207" cy="126" rx="75" ry="8"/><text x="207" y="148" text-anchor="middle">Shared database</text></g><path class="d-flow d-flow--down" d="M207 66 V78" pathLength="100"/><path class="d-flow d-flow--down2" d="M207 110 V118" pathLength="100"/></svg>
             </figure>
           </li>
           <li class="row" data-reveal>
