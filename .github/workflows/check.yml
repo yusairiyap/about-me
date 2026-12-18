@@ -1,0 +1,41 @@
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate HTML
+        run: npx --yes html-validate@9 index.html
+
+      - name: Check local links and assets
+        run: node tools/check-links.mjs
+
+      - name: Check scripts parse
+        run: node --check scripts/site.js
+
+      - name: Screenshots at phone, tablet and desktop widths
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          node tools/screenshots.mjs
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-${{ github.run_number }}
+          path: screenshots/
+          retention-days: 14

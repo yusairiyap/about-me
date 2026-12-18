@@ -2,7 +2,7 @@
 
 Yusairi Yap's portfolio, served by GitHub Pages at **https://yusairiyap.github.io/about-me/**.
 
-One static page, no build step: plain HTML, CSS and a small script. The hero draws a slowly turning point cloud of hills on a canvas, with one lime cluster marking the Klang Valley. It pauses off screen, has a Pause button, and stays still for anyone who prefers reduced motion.
+One static page, no build step: plain HTML, CSS and a small script. The hero draws a slowly turning point cloud of hills on a canvas, with one blue cluster marking the Klang Valley. It pauses off screen, has a Pause button, and stays still for anyone who prefers reduced motion.
 
 ## Files
 
