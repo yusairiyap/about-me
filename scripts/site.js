@@ -295,8 +295,6 @@
     const hold = () => { st.pausedUntil = Date.now() + 9000; };
     stepBtns.forEach((b) => b.addEventListener('click', () => { hold(); go(Number(b.dataset.step)); }));
     gameBtns.forEach((b) => b.addEventListener('click', () => { hold(); setGame(b.dataset.game); setTimeout(() => go(1), still() ? 0 : 350); }));
-    topup.addEventListener('pointerenter', hold);
-    topup.addEventListener('focusin', hold);
     st.timer = setInterval(tick, 2800);
     go(0);
   }
