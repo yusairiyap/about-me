@@ -40,6 +40,7 @@
           <li><a href="#path">Path</a></li>
         </ul>
       </nav>
+      <button class="nav__motion" type="button" data-motion-toggle aria-pressed="false">Pause<span class="nav__motion-long"> motion</span></button>
       <a class="btn btn--small" href="mailto:yusairiyap@gmail.com">Email me</a>
     </div>
   </header>
@@ -72,24 +73,32 @@
         </div>
         <ol class="rows">
           <li class="row" data-reveal>
-            <h3>Partner integrations</h3>
+            <div class="row__head"><h3>Partner integrations</h3><p class="tags">Written in C# and VB.NET</p></div>
             <p>Telco, bill-payment and pinless top-ups, plus direct game-credit APIs that replaced pre-bought PIN stock.</p>
-            <p class="tags">Written in C# and VB.NET</p>
+            <figure class="diagram ticks" data-live aria-label="Diagram: a merchant request goes through Fiuu to telco, bill, pinless and game partners">
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><path class="d-line" d="M78 81 H112" pathLength="100"/><path class="d-flow" style="--d:0s" d="M78 81 H112" pathLength="100"/><g class="d-node "><rect x="6" y="64" width="72" height="34" rx="3"/><text x="42.0" y="85.0" text-anchor="middle">Merchant</text></g><g class="d-node d-core"><rect x="112" y="64" width="60" height="34" rx="3"/><text x="142.0" y="85.0" text-anchor="middle">Fiuu</text></g><path class="d-line" d="M172 81 C 196 81, 196 26, 222 26" pathLength="100"/><path class="d-flow" style="--d:0.90s" d="M172 81 C 196 81, 196 26, 222 26" pathLength="100"/><g class="d-node d-end" style="--d:0.90s"><rect x="222" y="14" width="72" height="24" rx="3"/><text x="258.0" y="30.0" text-anchor="middle">Telco</text></g><path class="d-line" d="M172 81 C 196 81, 196 66, 222 66" pathLength="100"/><path class="d-flow" style="--d:1.25s" d="M172 81 C 196 81, 196 66, 222 66" pathLength="100"/><g class="d-node d-end" style="--d:1.25s"><rect x="222" y="54" width="72" height="24" rx="3"/><text x="258.0" y="70.0" text-anchor="middle">Bills</text></g><path class="d-line" d="M172 81 C 196 81, 196 106, 222 106" pathLength="100"/><path class="d-flow" style="--d:1.60s" d="M172 81 C 196 81, 196 106, 222 106" pathLength="100"/><g class="d-node d-end" style="--d:1.60s"><rect x="222" y="94" width="72" height="24" rx="3"/><text x="258.0" y="110.0" text-anchor="middle">Pinless</text></g><path class="d-line" d="M172 81 C 196 81, 196 146, 222 146" pathLength="100"/><path class="d-flow" style="--d:1.95s" d="M172 81 C 196 81, 196 146, 222 146" pathLength="100"/><g class="d-node d-end" style="--d:1.95s"><rect x="222" y="134" width="72" height="24" rx="3"/><text x="258.0" y="150.0" text-anchor="middle">Game</text></g></svg>
+            </figure>
           </li>
           <li class="row" data-reveal>
-            <h3>New services, end to end</h3>
+            <div class="row__head"><h3>New services, end to end</h3><p class="tags">On .NET 10 with SQL Server</p></div>
             <p>Designed a game recharge service from scratch: code structure, API design and database.</p>
-            <p class="tags">On .NET 10 with SQL Server</p>
+            <figure class="diagram ticks" data-live aria-label="Diagram: a new service built in three layers, API, service code and database, with a request travelling through them">
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><g class="d-node d-layer" style="--i:0"><rect x="40" y="10" width="170" height="34" rx="3"/><text x="125.0" y="31.0" text-anchor="middle">API design</text></g><g class="d-node d-layer" style="--i:1"><rect x="40" y="62" width="170" height="34" rx="3"/><text x="125.0" y="83.0" text-anchor="middle">Service code</text></g><g class="d-node d-layer" style="--i:2"><path d="M40 122 v26 a85 9 0 0 0 170 0 v-26"/><ellipse cx="125" cy="122" rx="85" ry="9"/><text x="125" y="146" text-anchor="middle">Database</text></g><path class="d-line" d="M246 20 V150" pathLength="100"/><path class="d-trip" d="M246 20 V150 V20" pathLength="100"/><g class="d-ok"><circle cx="246" cy="20" r="9"/><path d="M241.5 20 l3 3 l6 -6"/></g></svg>
+            </figure>
           </li>
           <li class="row" data-reveal>
-            <h3>Production on AWS</h3>
+            <div class="row__head"><h3>Production on AWS</h3><p class="tags">Running on Amazon EC2 and RDS</p></div>
             <p>Back office, partner APIs, terminal server and scheduled jobs, watched in New Relic and CloudWatch.</p>
-            <p class="tags">Running on Amazon EC2 and RDS</p>
+            <figure class="diagram ticks diagram--ops" data-live aria-label="Diagram: back office, partner APIs, terminal server and scheduled jobs on AWS, each watched in New Relic and CloudWatch">
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><rect class="d-zone" x="4" y="4" width="150" height="160" rx="4"/><text class="d-cap" x="14" y="20">AWS EC2 and RDS</text><g class="d-node d-svc"><rect x="14" y="30" width="130" height="24" rx="3"/><text x="79.0" y="46.0" text-anchor="middle">Back office</text></g><path class="d-line" d="M144 42 H206" pathLength="100"/><path class="d-flow d-flow--slow" style="--d:0.0s" d="M144 42 H206" pathLength="100"/><g class="d-node d-svc"><rect x="14" y="62" width="130" height="24" rx="3"/><text x="79.0" y="78.0" text-anchor="middle">Partner APIs</text></g><path class="d-line" d="M144 74 H206" pathLength="100"/><path class="d-flow d-flow--slow" style="--d:0.6s" d="M144 74 H206" pathLength="100"/><g class="d-node d-svc"><rect x="14" y="94" width="130" height="24" rx="3"/><text x="79.0" y="110.0" text-anchor="middle">Terminal server</text></g><path class="d-line" d="M144 106 H206" pathLength="100"/><path class="d-flow d-flow--slow" style="--d:1.2s" d="M144 106 H206" pathLength="100"/><g class="d-node d-svc"><rect x="14" y="126" width="130" height="24" rx="3"/><text x="79.0" y="142.0" text-anchor="middle">Scheduled jobs</text></g><path class="d-line" d="M144 138 H206" pathLength="100"/><path class="d-flow d-flow--slow" style="--d:1.8s" d="M144 138 H206" pathLength="100"/><rect class="d-panel" x="206" y="30" width="90" height="120" rx="3"/><path class="d-beat" style="--d:0.0s" d="M214 42 h18 l4 -7 l5 13 l4 -6 h39" pathLength="100"/><path class="d-beat" style="--d:0.6s" d="M214 74 h18 l4 -7 l5 13 l4 -6 h39" pathLength="100"/><path class="d-beat" style="--d:1.2s" d="M214 106 h18 l4 -7 l5 13 l4 -6 h39" pathLength="100"/><path class="d-beat" style="--d:1.8s" d="M214 138 h18 l4 -7 l5 13 l4 -6 h39" pathLength="100"/><text class="d-cap" x="296" y="20" text-anchor="end">New Relic, CloudWatch</text></svg>
+            </figure>
           </li>
           <li class="row" data-reveal>
-            <h3>AI agents and testing</h3>
+            <div class="row__head"><h3>AI agents and testing</h3><p class="tags">Built with Claude Code and Playwright</p></div>
             <p>A team agent platform, a release tool with go or no-go checks, and an AI-assisted test framework.</p>
-            <p class="tags">Built with Claude Code and Playwright</p>
+            <figure class="diagram ticks" data-live aria-label="Diagram: an agent pipeline from study to code, review, test, a go or no-go gate, then release">
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><path class="d-line" d="M10 70 H290" pathLength="100"/><g class="d-step" style="--i:0"><circle cx="24" cy="70" r="12"/><text x="24" y="98" text-anchor="middle">Study</text></g><g class="d-step" style="--i:1"><circle cx="80" cy="70" r="12"/><text x="80" y="98" text-anchor="middle">Code</text></g><g class="d-step" style="--i:2"><circle cx="136" cy="70" r="12"/><text x="136" y="98" text-anchor="middle">Review</text></g><g class="d-step" style="--i:3"><circle cx="192" cy="70" r="12"/><text x="192" y="98" text-anchor="middle">Test</text></g><g class="d-gate"><rect x="235" y="58" width="24" height="24" rx="3" transform="rotate(45 247 70)"/><text x="247" y="40" text-anchor="middle">Go or no-go</text></g><g class="d-step d-step--end" style="--i:5"><circle cx="284" cy="70" r="8"/><text x="276" y="98" text-anchor="middle">Release</text></g><circle class="d-token" cx="24" cy="70" r="5"/><text class="d-cap" x="10" y="140">Agents take a ticket from study to release,</text><text class="d-cap" x="10" y="156">with approval gates on the way.</text></svg>
+            </figure>
           </li>
         </ol>
       </div>
@@ -101,11 +110,15 @@
           <h2 id="case-title">E-invoicing, from design to support</h2>
           <p class="lead">When Malaysia moved to LHDN e-invoicing, I led Fiuu’s integration as main engineer.</p>
           <p>I designed it, built it and still support it.</p>
+          <figure class="diagram ticks diagram--wide" data-live aria-label="Diagram: an e-invoice goes from Fiuu to LHDN MyInvois and comes back validated">
+              <svg viewBox="0 0 360 168" aria-hidden="true" focusable="false"><g class="d-node "><rect x="6" y="60" width="70" height="34" rx="3"/><text x="41.0" y="81.0" text-anchor="middle">Fiuu</text></g><path class="d-line" d="M76 77 H126" pathLength="100"/><path class="d-flow" style="--d:0s" d="M76 77 H126" pathLength="100"/><g class="d-doc"><path d="M126 36 h56 l14 14 v68 h-70 z"/><path d="M182 36 v14 h14"/><path class="d-ln" style="--i:0" d="M136 62 h44" pathLength="100"/><path class="d-ln" style="--i:1" d="M136 74 h50" pathLength="100"/><path class="d-ln" style="--i:2" d="M136 86 h36" pathLength="100"/><path class="d-ln" style="--i:3" d="M136 98 h46" pathLength="100"/><text x="161" y="134" text-anchor="middle">E-invoice</text></g><path class="d-line" d="M196 77 H246" pathLength="100"/><path class="d-flow" style="--d:1.6s" d="M196 77 H246" pathLength="100"/><g class="d-node d-end" style="--d:1.6s"><rect x="246" y="60" width="108" height="34" rx="3"/><text x="300.0" y="81.0" text-anchor="middle">LHDN MyInvois</text></g><g class="d-ok d-ok--late"><circle cx="300" cy="128" r="11"/><path d="M294.5 128 l3.5 3.5 l7 -7"/></g><text class="d-cap" x="300" y="158" text-anchor="middle">Validated</text></svg>
+            </figure>
         </div>
-        <figure class="ticks award">
+        <figure class="ticks award" data-live>
+          <svg class="award__ring" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle class="r1" cx="100" cy="100" r="92" pathLength="100"/><circle class="r2" cx="100" cy="100" r="78" pathLength="100"/></svg>
           <p class="award__label">Fiuu Innovation Champion Award</p>
           <p class="award__figure num">2025</p>
-          <p class="award__note">For proposing and co-building the release tool the team now uses on every release.</p>
+          <p class="award__note">Given at Fiuu in July 2025.</p>
         </figure>
       </div>
     </section>
@@ -128,6 +141,7 @@
         <ul class="index" id="project-list">
           <li class="index__row" data-kind="android">
             <a class="index__link" href="https://github.com/yusairiyap/zrAuto">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 17h14M6 17v2M18 17v2M4 13l2-6h12l2 6v4H4z"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>
               <span class="index__name">zrAuto</span>
               <span class="index__what">A media player for Android Auto with YouTube, offline downloads and lyrics, built on the open-source Fermata player.</span>
               <span class="index__stack">Android, Java</span>
@@ -135,6 +149,7 @@
           </li>
           <li class="index__row" data-kind="flutter web">
             <a class="index__link" href="https://yusairiyap.github.io/zrNotes/">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>
               <span class="index__name">zrNotes</span>
               <span class="index__what">Notes on a free canvas with folders, subnotes, a mind map and six looks. Open the web version.</span>
               <span class="index__stack">Flutter, Supabase</span>
@@ -142,6 +157,7 @@
           </li>
           <li class="index__row" data-kind="flutter">
             <a class="index__link" href="https://github.com/yusairiyap/pc-ify">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="13" height="10" rx="1"/><path d="M7 18h5M9.5 14v4"/><path class="i-wave" d="M18 9a3 3 0 0 1 0 4M20 7a6 6 0 0 1 0 8"/></svg>
               <span class="index__name">pc-ify</span>
               <span class="index__what">Stream and download files from a home PC or phone to any device on the same Wi-Fi, no internet needed.</span>
               <span class="index__stack">Flutter, Dart, WinForms</span>
@@ -149,6 +165,7 @@
           </li>
           <li class="index__row" data-kind="flutter">
             <a class="index__link" href="https://github.com/yusairiyap/zrGallery">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
               <span class="index__name">zrGallery</span>
               <span class="index__what">A photo and video gallery with live collages and a tablet layout.</span>
               <span class="index__stack">Flutter</span>
@@ -156,6 +173,7 @@
           </li>
           <li class="index__row" data-kind="web">
             <a class="index__link" href="https://github.com/yusairiyap/makanApe">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path class="i-spin" d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>
               <span class="index__name">makanApe</span>
               <span class="index__what">Can’t decide where to eat? It finds places near you and spins a wheel.</span>
               <span class="index__stack">Next.js, OpenStreetMap</span>
@@ -163,6 +181,7 @@
           </li>
           <li class="index__row" data-kind="watch">
             <div class="index__link">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6V3h6v3M9 18v3h6v-3"/><path class="i-hand" d="M12 9v3l2 1"/></svg>
               <span class="index__name">Islamic Prayer Times</span>
               <span class="index__what">Prayer times on Zepp OS watches, with <strong class="num">70,000+</strong> downloads worldwide.</span>
               <span class="index__stack">Zepp OS, JavaScript</span>
@@ -170,6 +189,7 @@
           </li>
           <li class="index__row" data-kind="watch">
             <div class="index__link">
+              <svg class="index__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6V3h6v3M9 18v3h6v-3"/><path class="i-needle" d="M12 8.5l1.6 3.5L12 15.5 10.4 12z"/></svg>
               <span class="index__name">Islamic Qibla</span>
               <span class="index__what">A Qibla compass for Zepp OS watches, downloaded in <strong class="num">120+</strong> countries.</span>
               <span class="index__stack">Zepp OS, JavaScript</span>
@@ -187,7 +207,10 @@
           <li class="stage">
             <h3 class="stage__head">1.0 Study</h3>
             <div class="stage__body stage__body--figure">
-              <p class="figure num">3.96<span class="u">&thinsp;/ 4.00</span></p>
+              <div class="gauge" data-live>
+                <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="g-track" cx="60" cy="60" r="52" pathLength="100"/><circle class="g-fill" cx="60" cy="60" r="52" pathLength="100"/></svg>
+                <p class="figure num">3.96<span class="u">&thinsp;/ 4.00</span></p>
+              </div>
               <p>Bachelor of Software Engineering (Hons.), Universiti Selangor, 2021. Chancellor’s Award, best student of the faculty and of the programme.</p>
             </div>
           </li>
@@ -201,6 +224,9 @@
           <li class="stage">
             <h3 class="stage__head">3.0 Ship</h3>
             <div class="stage__body">
+              <figure class="timeline" data-live aria-label="Timeline from 2020 to now: intern at Razer Malaysia, then software engineer and senior software engineer at Fiuu">
+                <svg viewBox="0 0 600 70" aria-hidden="true" focusable="false"><path class="d-line" d="M0 30 H600"/><g class="t-year"><path d="M20 24 V36"/><text x="20" y="60" text-anchor="middle">2020</text></g><g class="t-year"><path d="M100 24 V36"/><text x="100" y="60" text-anchor="middle">2021</text></g><g class="t-year t-year--minor"><path d="M180 24 V36"/><text x="180" y="60" text-anchor="middle">2022</text></g><g class="t-year t-year--minor"><path d="M260 24 V36"/><text x="260" y="60" text-anchor="middle">2023</text></g><g class="t-year t-year--minor"><path d="M340 24 V36"/><text x="340" y="60" text-anchor="middle">2024</text></g><g class="t-year"><path d="M420 24 V36"/><text x="420" y="60" text-anchor="middle">2025</text></g><g class="t-year"><path d="M500 24 V36"/><text x="500" y="60" text-anchor="middle">2026</text></g><path class="t-seg" style="--i:0" d="M86 30 H110" pathLength="100"/><path class="t-seg" style="--i:1" d="M126 30 H440" pathLength="100"/><path class="t-seg t-seg--now" style="--i:2" d="M440 30 H577" pathLength="100"/><circle class="t-now" cx="577" cy="30" r="5"/></svg>
+              </figure>
               <table class="log">
                 <caption class="visually-hidden">Roles so far</caption>
                 <thead><tr><th scope="col">Role</th><th scope="col">Where</th><th scope="col">When</th></tr></thead>

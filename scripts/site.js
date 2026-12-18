@@ -1,6 +1,23 @@
 (() => {
   'use strict';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---------- one switch for all motion ---------- */
+  const motionBtn = document.querySelector('[data-motion-toggle]');
+  const motion = {
+    held: false,
+    listeners: [],
+    set(held) {
+      this.held = held;
+      document.documentElement.classList.toggle('motion-held', held);
+      if (motionBtn) {
+        motionBtn.setAttribute('aria-pressed', String(held));
+        motionBtn.firstChild.textContent = held ? 'Play' : 'Pause';
+      }
+      this.listeners.forEach((fn) => fn(held));
+    },
+  };
+  if (motionBtn) motionBtn.addEventListener('click', () => motion.set(!motion.held));
   const css = getComputedStyle(document.documentElement);
   const token = (name) => css.getPropertyValue(name).trim();
 
@@ -168,9 +185,11 @@
     };
     const remember = () => { state.frozenAt = performance.now() - state.t0; };
 
-    if (toggle) toggle.addEventListener('click', () => { if (!state.held) remember(); state.held = !state.held; sync(); });
+    const setHeld = (held) => { if (held && !state.held) remember(); state.held = held; sync(); };
+    if (toggle) toggle.addEventListener('click', () => motion.set(!motion.held));
+    motion.listeners.push(setHeld);
     new IntersectionObserver(([e]) => { if (!e.isIntersecting) remember(); state.seen = e.isIntersecting; sync(); }).observe(fig);
-    reduce.addEventListener('change', () => { state.held = reduce.matches; sync(); });
+    reduce.addEventListener('change', () => { state.held = reduce.matches || motion.held; sync(); });
     new ResizeObserver(() => { resize(); if (!fig.classList.contains('is-running')) draw(state.frozenAt); }).observe(canvas);
     resize();
     sync();
@@ -231,4 +250,11 @@
     if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
   }), { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+
+  /* ---------- diagrams move only while on screen ---------- */
+  const live = new IntersectionObserver((es) => es.forEach((e) => {
+    e.target.classList.toggle('is-live', e.isIntersecting);
+    if (e.isIntersecting) e.target.classList.add('is-in');
+  }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-live]').forEach((el) => live.observe(el));
 })();
