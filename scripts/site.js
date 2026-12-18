@@ -12,7 +12,9 @@
       document.documentElement.classList.toggle('motion-held', held);
       if (motionBtn) {
         motionBtn.setAttribute('aria-pressed', String(held));
-        motionBtn.firstChild.textContent = held ? 'Play' : 'Pause';
+        const sLabel = held ? 'Play motion' : 'Pause motion';
+        motionBtn.setAttribute('aria-label', sLabel);
+        motionBtn.title = sLabel;
       }
       this.listeners.forEach((fn) => fn(held));
     },
@@ -25,7 +27,6 @@
   const fig = document.querySelector('.hero__cloud');
   const canvas = document.getElementById('cloud');
   const callout = document.getElementById('callout');
-  const toggle = fig && fig.querySelector('[data-loop-toggle]');
 
   // Resolve theme colours (oklch tokens) to rgb through the canvas itself.
   const toRgb = (() => {
@@ -181,12 +182,10 @@
       } else {
         draw(state.frozenAt);
       }
-      if (toggle) toggle.textContent = state.held ? 'Play' : 'Pause';
     };
     const remember = () => { state.frozenAt = performance.now() - state.t0; };
 
     const setHeld = (held) => { if (held && !state.held) remember(); state.held = held; sync(); };
-    if (toggle) toggle.addEventListener('click', () => motion.set(!motion.held));
     motion.listeners.push(setHeld);
     new IntersectionObserver(([e]) => { if (!e.isIntersecting) remember(); state.seen = e.isIntersecting; sync(); }).observe(fig);
     reduce.addEventListener('change', () => { state.held = reduce.matches || motion.held; sync(); });
