@@ -80,10 +80,47 @@
             </figure>
           </li>
           <li class="row" data-reveal>
-            <div class="row__head"><h3>New services, end to end</h3><p class="tags">On .NET 10 with SQL Server</p></div>
-            <p>Designed a game recharge service from scratch: code structure, API design and database.</p>
-            <figure class="diagram ticks" data-live aria-label="Diagram: a new service built in three layers, API, service code and database, with a request travelling through them">
-              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><g class="d-node d-layer" style="--i:0"><rect x="40" y="10" width="170" height="34" rx="3"/><text x="125.0" y="31.0" text-anchor="middle">API design</text></g><g class="d-node d-layer" style="--i:1"><rect x="40" y="62" width="170" height="34" rx="3"/><text x="125.0" y="83.0" text-anchor="middle">Service code</text></g><g class="d-node d-layer" style="--i:2"><path d="M40 122 v26 a85 9 0 0 0 170 0 v-26"/><ellipse cx="125" cy="122" rx="85" ry="9"/><text x="125" y="146" text-anchor="middle">Database</text></g><path class="d-line" d="M246 20 V150" pathLength="100"/><path class="d-trip" d="M246 20 V150 V20" pathLength="100"/><g class="d-ok"><circle cx="246" cy="20" r="9"/><path d="M241.5 20 l3 3 l6 -6"/></g></svg>
+            <div class="row__head"><h3>New services, end to end</h3><p class="tags">A new product line for merchants</p></div>
+            <p>Built a game recharge service from scratch: code, API and database. Try the player’s flow.</p>
+            <figure class="topup ticks" data-topup data-live aria-label="Interactive game top-up demo: pick a game, enter a player ID, pay, then see the credits arrive in the game">
+              <ol class="topup__steps"><li><button type="button" data-step="0" aria-pressed="true"><span class="num">1</span> Pick game</button></li>
+          <li class="row" data-reveal>
+            <div class="row__head"><h3>One platform, two countries</h3><p class="tags">Data migration and cross-country logins</p></div>
+            <p>Merged the Malaysia and global systems into one codebase, then moved the Philippines onto it.</p>
+            <figure class="diagram ticks diagram--country" data-live data-country aria-label="Diagram: Malaysia and the Philippines share one portal, API and database">
+              <div class="country" role="group" aria-label="Show a country">
+                <button type="button" data-cc-btn="MY" aria-pressed="true">Malaysia</button>
+                <button type="button" data-cc-btn="PH" aria-pressed="false">Philippines</button>
+              </div>
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><rect class="d-zone" x="112" y="4" width="184" height="160" rx="4"/><text class="d-cap" x="122" y="20">One codebase</text><g class="d-node d-country" data-country-node="MY"><rect x="6" y="36" width="84" height="28" rx="3"/><text x="48.0" y="54.0" text-anchor="middle">Malaysia</text></g><g class="d-node d-country" data-country-node="PH"><rect x="6" y="104" width="84" height="28" rx="3"/><text x="48.0" y="122.0" text-anchor="middle">Philippines</text></g><path class="d-line" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-line" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--my" d="M90 50 C 110 50, 110 50, 132 50" pathLength="100"/><path class="d-flow d-flow--ph" d="M90 118 C 110 118, 110 50, 132 50" pathLength="100"/><g class="d-node d-layer" style="--i:0"><rect x="132" y="34" width="150" height="32" rx="3"/><text x="207" y="54" text-anchor="middle" data-cur>Portal, prices in RM</text></g><g class="d-node d-layer" style="--i:1"><rect x="132" y="78" width="150" height="32" rx="3"/><text x="207" y="98" text-anchor="middle" data-cc>API, country MY</text></g><g class="d-node d-layer" style="--i:2"><path d="M132 126 v22 a75 8 0 0 0 150 0 v-22"/><ellipse cx="207" cy="126" rx="75" ry="8"/><text x="207" y="148" text-anchor="middle">Shared database</text></g><path class="d-flow d-flow--down" d="M207 66 V78" pathLength="100"/><path class="d-flow d-flow--down2" d="M207 110 V118" pathLength="100"/></svg>
+            </figure>
+          </li><li><button type="button" data-step="1" aria-pressed="false"><span class="num">2</span> Player ID</button></li><li><button type="button" data-step="2" aria-pressed="false"><span class="num">3</span> Pay</button></li><li><button type="button" data-step="3" aria-pressed="false"><span class="num">4</span> In game</button></li></ol>
+              <div class="topup__stage">
+                <div class="topup__panel is-on" data-panel="0">
+                  <p class="topup__title">Choose a game</p>
+                  <div class="topup__games"><button type="button" class="topup__game" data-game="Arena" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19l8-8M14 4l6 6-9 9-2 0 0-2z"/><path d="M4 16l4 4"/></svg><span>Arena</span></button><button type="button" class="topup__game" data-game="Racing" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 16l2-6h12l2 6v3H4z"/><circle cx="8" cy="17" r="1.5"/><circle cx="16" cy="17" r="1.5"/></svg><span>Racing</span></button><button type="button" class="topup__game" data-game="Puzzle" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Puzzle</span></button></div>
+                </div>
+                <div class="topup__panel" data-panel="1">
+                  <p class="topup__title"><span data-game-name>Arena</span> top-up</p>
+                  <div class="topup__field"><span class="topup__label">Player ID</span><span class="topup__input"><span data-typed>88124471</span><span class="topup__caret"></span></span></div>
+                  <div class="topup__chips"><span>100</span><span class="is-on">500</span><span>1,000</span><span class="topup__unit">credits</span></div>
+                </div>
+                <div class="topup__panel" data-panel="2">
+                  <div class="topup__pay">
+                    <span class="topup__spin" aria-hidden="true"></span>
+                    <svg class="topup__tick" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22"/><path d="M14 25l7 7 13-14" pathLength="100"/></svg>
+                    <p class="topup__title">Payment successful</p>
+                    <p class="topup__note">500 credits for player 88124471</p>
+                  </div>
+                </div>
+                <div class="topup__panel" data-panel="3">
+                  <div class="topup__game-screen">
+                    <svg class="topup__player" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><circle class="face" cx="40" cy="40" r="30"/><circle class="eye" cx="30" cy="34" r="3"/><circle class="eye" cx="50" cy="34" r="3"/><path class="smile" d="M27 46c4 8 22 8 26 0"/><path class="spark s1" d="M10 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path class="spark s2" d="M68 10l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/></svg>
+                    <p class="topup__gain num">+500</p>
+                    <p class="topup__note">credits landed in <span data-game-name>Arena</span></p>
+                  </div>
+                </div>
+              </div>
             </figure>
           </li>
           <li class="row" data-reveal>
@@ -97,7 +134,14 @@
             <div class="row__head"><h3>AI agents and testing</h3><p class="tags">Built with Claude Code and Playwright</p></div>
             <p>A team agent platform, a release tool with go or no-go checks, and an AI-assisted test framework.</p>
             <figure class="diagram ticks" data-live aria-label="Diagram: an agent pipeline from study to code, review, test, a go or no-go gate, then release">
-              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><path class="d-line" d="M10 70 H290" pathLength="100"/><g class="d-step" style="--i:0"><circle cx="24" cy="70" r="12"/><text x="24" y="98" text-anchor="middle">Study</text></g><g class="d-step" style="--i:1"><circle cx="80" cy="70" r="12"/><text x="80" y="98" text-anchor="middle">Code</text></g><g class="d-step" style="--i:2"><circle cx="136" cy="70" r="12"/><text x="136" y="98" text-anchor="middle">Review</text></g><g class="d-step" style="--i:3"><circle cx="192" cy="70" r="12"/><text x="192" y="98" text-anchor="middle">Test</text></g><g class="d-gate"><rect x="235" y="58" width="24" height="24" rx="3" transform="rotate(45 247 70)"/><text x="247" y="40" text-anchor="middle">Go or no-go</text></g><g class="d-step d-step--end" style="--i:5"><circle cx="284" cy="70" r="8"/><text x="276" y="98" text-anchor="middle">Release</text></g><circle class="d-token" cx="24" cy="70" r="5"/><text class="d-cap" x="10" y="140">Agents take a ticket from study to release,</text><text class="d-cap" x="10" y="156">with approval gates on the way.</text></svg>
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><path class="d-line" d="M10 70 H290" pathLength="100"/><g class="d-step" style="--i:0"><circle cx="24" cy="70" r="12"/><text x="24" y="98" text-anchor="middle">Study</text></g><g class="d-step" style="--i:1"><circle cx="80" cy="70" r="12"/><text x="80" y="98" text-anchor="middle">Code</text></g><g class="d-step" style="--i:2"><circle cx="136" cy="70" r="12"/><text x="136" y="98" text-anchor="middle">Review</text></g><g class="d-step" style="--i:3"><circle cx="192" cy="70" r="12"/><text x="192" y="98" text-anchor="middle">Test</text></g><g class="d-gate"><rect x="235" y="58" width="24" height="24" rx="3" transform="rotate(45 247 70)"/><text x="247" y="40" text-anchor="middle">Go or no-go</text></g><g class="d-step d-step--end" style="--i:5"><circle cx="284" cy="70" r="8"/><text x="276" y="98" text-anchor="middle">Release</text></g><circle class="d-token" cx="24" cy="70" r="5"/></svg>
+            </figure>
+          </li>
+          <li class="row" data-reveal>
+            <div class="row__head"><h3>Guiding the team</h3><p class="tags">Code reviews and mentoring</p></div>
+            <p>I guide interns and junior engineers through code reviews and the practices we build on: shared code, tests and secure defaults.</p>
+            <figure class="diagram ticks diagram--lead" data-live aria-label="Diagram: I mentor interns and junior engineers, and review their code with comments before approving it">
+              <svg viewBox="0 0 300 168" aria-hidden="true" focusable="false"><g class="d-node d-core"><rect x="6" y="70" width="56" height="28" rx="3"/><text x="34.0" y="88.0" text-anchor="middle">Me</text></g><g class="d-node d-mentee"><rect x="6" y="14" width="56" height="26" rx="3"/><text x="34.0" y="31.0" text-anchor="middle">Interns</text></g><g class="d-node d-mentee"><rect x="6" y="128" width="56" height="26" rx="3"/><text x="34.0" y="145.0" text-anchor="middle">Juniors</text></g><path class="d-line" d="M34 70 V40 M34 98 V128" pathLength="100"/><path class="d-flow d-flow--m1" d="M34 70 V40" pathLength="100"/><path class="d-flow d-flow--m2" d="M34 98 V128" pathLength="100"/><rect class="d-panel" x="82" y="6" width="214" height="156" rx="3"/><text class="d-cap" x="92" y="22">Code review</text><rect class="d-code " x="92" y="32" width="120" height="5" rx="2"/><rect class="d-code d-code--del" x="92" y="44" width="88" height="5" rx="2"/><rect class="d-code d-code--add" x="92" y="56" width="140" height="5" rx="2"/><rect class="d-code d-code--add" x="92" y="68" width="104" height="5" rx="2"/><rect class="d-code " x="92" y="80" width="76" height="5" rx="2"/><g class="d-note" style="--i:0"><rect x="100" y="96" width="188" height="20" rx="3"/><text x="108" y="110">Reuse the shared library here</text></g><g class="d-note" style="--i:1"><rect x="100" y="120" width="188" height="20" rx="3"/><text x="108" y="134">Add a test for the timeout case</text></g><g class="d-approve"><rect x="216" y="144" width="72" height="14" rx="7"/><text x="252" y="154.5" text-anchor="middle">Approved</text></g></svg>
             </figure>
           </li>
         </ol>

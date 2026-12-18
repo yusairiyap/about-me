@@ -245,6 +245,85 @@
   }), { rootMargin: '-45% 0px -50% 0px' });
   links.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 
+  /* ---------- game top-up demo ---------- */
+  const topup = document.querySelector('[data-topup]');
+  if (topup) {
+    const stepBtns = [...topup.querySelectorAll('[data-step]')];
+    const panels = [...topup.querySelectorAll('[data-panel]')];
+    const gameBtns = [...topup.querySelectorAll('[data-game]')];
+    const names = topup.querySelectorAll('[data-game-name]');
+    const typed = topup.querySelector('[data-typed]');
+    const pay = topup.querySelector('.topup__pay');
+    const ID = typed ? typed.textContent : '';
+    const st = { step: 0, game: 'Arena', timer: 0, typeTimer: 0, payTimer: 0, pausedUntil: 0 };
+    const still = () => reduce.matches;
+
+    const setGame = (g) => {
+      st.game = g;
+      gameBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.game === g)));
+      names.forEach((n) => { n.textContent = g; });
+    };
+    const typeId = () => {
+      clearInterval(st.typeTimer);
+      if (!typed) return;
+      if (still()) { typed.textContent = ID; return; }
+      let n = 0; typed.textContent = '';
+      st.typeTimer = setInterval(() => { n++; typed.textContent = ID.slice(0, n); if (n >= ID.length) clearInterval(st.typeTimer); }, 90);
+    };
+    const runPay = () => {
+      clearTimeout(st.payTimer);
+      if (!pay) return;
+      pay.classList.remove('is-done');
+      if (still()) { pay.classList.add('is-done'); return; }
+      st.payTimer = setTimeout(() => pay.classList.add('is-done'), 1000);
+    };
+    const go = (n) => {
+      st.step = n;
+      stepBtns.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.step) === n)));
+      panels.forEach((p) => p.classList.toggle('is-on', Number(p.dataset.panel) === n));
+      if (n === 1) typeId();
+      if (n === 2) runPay();
+    };
+    const canRun = () => !still() && !motion.held && topup.classList.contains('is-live') && Date.now() > st.pausedUntil;
+    const tick = () => {
+      if (canRun()) {
+        let n = (st.step + 1) % 4;
+        if (n === 0) setGame(gameBtns[(gameBtns.findIndex((b) => b.dataset.game === st.game) + 1) % gameBtns.length].dataset.game);
+        go(n);
+      }
+    };
+    const hold = () => { st.pausedUntil = Date.now() + 9000; };
+    stepBtns.forEach((b) => b.addEventListener('click', () => { hold(); go(Number(b.dataset.step)); }));
+    gameBtns.forEach((b) => b.addEventListener('click', () => { hold(); setGame(b.dataset.game); setTimeout(() => go(1), still() ? 0 : 350); }));
+    topup.addEventListener('pointerenter', hold);
+    topup.addEventListener('focusin', hold);
+    st.timer = setInterval(tick, 2800);
+    go(0);
+  }
+
+  /* ---------- one platform, two countries ---------- */
+  const cc = document.querySelector('[data-country]');
+  if (cc) {
+    const btns = [...cc.querySelectorAll('[data-cc-btn]')];
+    const nodes = [...cc.querySelectorAll('[data-country-node]')];
+    const cur = cc.querySelector('[data-cur]');
+    const code = cc.querySelector('[data-cc]');
+    let pickedUntil = 0;
+    const show = (c) => {
+      cc.dataset.cc = c;
+      btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ccBtn === c)));
+      nodes.forEach((n) => n.classList.toggle('is-on', n.dataset.countryNode === c));
+      if (cur) cur.textContent = `Portal, prices in ${c === 'MY' ? 'RM' : 'PHP'}`;
+      if (code) code.textContent = `API, country ${c}`;
+    };
+    btns.forEach((b) => b.addEventListener('click', () => { pickedUntil = Date.now() + 12000; show(b.dataset.ccBtn); }));
+    setInterval(() => {
+      if (reduce.matches || motion.held || !cc.classList.contains('is-live') || Date.now() < pickedUntil) return;
+      show(cc.dataset.cc === 'MY' ? 'PH' : 'MY');
+    }, 3600);
+    show('MY');
+  }
+
   /* ---------- one reveal ---------- */
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
