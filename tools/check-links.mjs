@@ -6,7 +6,7 @@ for (const page of ['index.html', '404.html']) {
   const html = readFileSync(page, 'utf8');
   for (const [, ref] of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
     if (/^(https?:|mailto:|data:)/.test(ref)) continue;
-    const path = ref.replace(/^\/about-me\//, '').replace(/^\.\//, '').split('?')[0];
+    const path = ref.replace(/^\//, '').replace(/^\.\//, '').split('?')[0];
     if (!path || path.endsWith('/')) continue;
     if (!existsSync(path)) { console.error(`${page}: missing ${ref}`); bad++; }
   }
